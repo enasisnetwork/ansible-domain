@@ -139,7 +139,7 @@ help: Remove unused `noqa` directive
 79 |         """
    |
 
-PLR1704 Redefining argument with the local name `value`
+PLR1704 Redefining parameter with the local name `value`
   --> collection/plugins/action/named/horizon.py:96:18
    |
 94 |         items = value.items()
@@ -315,7 +315,7 @@ help: Remove unused `noqa` directive
 83 |         """
    |
 
-PLR1704 Redefining argument with the local name `value`
+PLR1704 Redefining parameter with the local name `value`
    --> collection/plugins/action/named/params.py:100:18
     |
  98 |         items = value.items()
